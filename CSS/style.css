@@ -1,0 +1,68 @@
+.nav-item {
+    margin-left: 25px;
+    padding: 0 10px;
+    border-radius: 15px;
+    transition: 1s ease;
+    background-color: rgb(135, 235, 161);
+
+}
+
+.nav-item:hover {
+    background-color: rgb(204, 176, 15);
+    color: antiquewhite;
+}
+
+.nav-item:hover a {
+    color: antiquewhite !important;
+}
+
+.active {
+    color: rgb(64, 119, 8) !important;
+}
+
+.text {
+    text-align: justify;
+}
+
+.card-text {
+    text-align: justify;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+body {
+  padding-top: 120px; /* adjust based on menu height */
+}
+
+.card-img-top{
+    transition: transform 0.7s ease;
+}
+.card-img-top:hover {
+    filter: brightness(50%);
+    transform: scale(0.9);
+
+}
+.btn {
+    color: rgb(247, 251, 255);
+    background-color: rgb(97, 165, 106);
+}
+
+.btn:hover{
+    background-color: rgb(35, 92, 59);
+    color: aliceblue;
+    font-size: 20px;
+}
+.card-img-bottom{
+    transition: transform 0.7s ease;
+}
+.card-img-bottom:hover{
+    filter: brightness(50%);
+    transform: scale(0.9);
+
+}
